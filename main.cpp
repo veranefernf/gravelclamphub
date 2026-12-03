@@ -26,28 +26,17 @@ void parity_count() {
     (void)odds;
 }
 
-void vector_reverse() {
-    std::vector<int> values;
-    values.push_back(1);
-    values.push_back(2);
-    values.push_back(3);
-    std::vector<int> rev;
-    for (std::size_t i = values.size(); i > 0; --i) rev.push_back(values[i - 1]);
-    (void)rev;
-}
-
 extern "C" int gentle_grove();
-extern "C" void bright_spruce();
-extern "C" void lucid_crescent();
-extern "C" void eager_meadow();
+extern "C" void subtle_canyon();
+extern "C" void cobalt_quartz();
+extern "C" void mellow_delta();
 
 int main() {
     count_bits();
     small_factorial();
     parity_count();
-    vector_reverse();
-    bright_spruce();
-    lucid_crescent();
-    eager_meadow();
+    subtle_canyon();
+    cobalt_quartz();
+    mellow_delta();
     return gentle_grove();
 }
